@@ -6,7 +6,7 @@ and ERROR entries. Optionally filters the report to a single level.
 Built as Project 0 of my AI Engineer bootcamp — my first CLI tool.
 
 ## Usage
-```
+
 Count all log levels in a file:
 
 python main.py sample_log.txt
@@ -15,23 +15,23 @@ python main.py sample_log.txt
 INFO: 4
 WARNING: 2
 ERROR: 1
-```
+
 Show only one level:
 
 python main.py sample_log.txt --level ERROR
 
 ERROR: 1
-```
+
 Missing file? You get a clear error instead of a crash:
 
 python main.py does_not_exist.txt
 
 Error: File not found: does_not_exist.txt
-```
+
 Full options:
 
 python main.py --help
-```
+
 
 ## How it works
 
